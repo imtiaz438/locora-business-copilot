@@ -265,7 +265,9 @@ export const SEO_RESOURCES_DATABASE: Record<string, SeoResourceArticle> = {
       { id: 'reviews', title: '6. Reviews: Asking, Answering & What AI Does With Them' },
       { id: 'ai-visibility', title: '7. How Your Profile Information Affects AI Recommendations' },
       { id: 'suspension-safety', title: '8. Avoiding Account Suspensions & Policy Traps' },
-      { id: 'hub-guides', title: '9. When Something Goes Wrong — and Going Further' }
+      { id: 'hub-guides', title: '9. When Something Goes Wrong — and Going Further' },
+      { id: 'description-templates', title: '10. Google Business Profile Description Examples & Templates' },
+      { id: 'business-resources', title: '11. Essential Google Business Resources & Optimization Tools' }
     ],
     sections: [
       {
@@ -368,6 +370,31 @@ export const SEO_RESOURCES_DATABASE: Record<string, SeoResourceArticle> = {
           'Going further: ranking in the Map Pack has its own guide to the 2026 ranking factors, and our free 40-point local SEO checklist turns this whole hub into a tick-off audit — profile first, then your website, then your reputation. If you would rather see the verdict than work the list yourself, LocoraAI\'s free business checkup reads your public website and scores how well it backs up your profile — name, phone and address consistency, service pages, structured data and more — in about a minute.'
         ],
         keyTakeaway: 'One hub, one guide per problem: suspension, verification, visibility, duplicates and ranking each have a dedicated walkthrough linked from this page.'
+      },
+      {
+        id: 'description-templates',
+        heading: '10. Google Business Profile Description Examples & Templates',
+        content: [
+          'Your Google Business Profile description tells both local customers and AI search assistants what your company does, where you operate, and why someone should choose you. Keep your description under 750 characters, place your primary service and city in the first two sentences, and avoid promotional hype or links so Google publishes it without edits.',
+          'Ready-to-use Google business description templates — replace the bracketed parts with your real details:',
+          'Local service business (plumber, HVAC, contractor): "[Business Name] provides licensed [primary service] and emergency repairs across [City/Service Area]. With [X]+ years of local experience, our team handles [service 1], [service 2], and [service 3] with upfront pricing and same-day availability."',
+          'Healthcare & dental practice: "[Practice Name] is a patient-focused [dental/medical] clinic in [City] offering preventive, restorative, and emergency care. We help families and individuals maintain long-term oral health with modern diagnostics, transparent treatment plans, and flexible scheduling."',
+          'B2B & local agency: "[Company Name] helps local businesses in [City/Region] grow through [core service 1] and [core service 2]. We work directly with owners and managers to improve local search visibility, generate qualified leads, and track measurable results."',
+          'Whichever template you start from, read the finished description aloud. If it sounds like something you would say to a customer asking about you, it is right; if it reads like a keyword list, rewrite it — AI assistants increasingly quote descriptions back to customers almost verbatim.'
+        ],
+        keyTakeaway: 'Under 750 characters, primary service and city in the first two sentences, no hype and no links — a description written for customers is the one Google and AI assistants can use.'
+      },
+      {
+        id: 'business-resources',
+        heading: '11. Essential Google Business Resources & Optimization Tools',
+        content: [
+          'Managing a Google company profile works best when you pair official Google tools with regular local visibility checks. Use these core Google Business resources to keep your listing accurate and competitive:',
+          'Google Business Profile Manager (business.google.com): update your primary category, business hours, services, photos, and Google Business description directly.',
+          'Google Business Profile Help & Guidelines: verify eligibility rules for service-area businesses, storefront signage, and review policies before making major edits.',
+          'LocoraAI free local checkup (locoraai.com/checkup): audit your Google Business Profile completeness, review velocity, local directory consistency, and AI search visibility in about 60 seconds.',
+          'LocoraAI local SEO checklist (in this resources hub): follow a step-by-step checklist to align your website with your Google profile — name, address, phone, services and structured data saying the same thing everywhere.'
+        ],
+        keyTakeaway: 'Official Google tools for the listing itself, a regular visibility check for everything around it — that pairing keeps a profile accurate and competitive.'
       }
     ],
     faqs: [
