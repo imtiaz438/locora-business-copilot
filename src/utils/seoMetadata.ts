@@ -24,9 +24,9 @@ export interface ResolvedMetadata {
  */
 export const MARKETING_METADATA: Record<string, PageMetadata> = {
   home: {
-    title: 'Locora AI — AI Business OS for Local Growth',
+    title: 'Free AI Visibility Checkup for Local Businesses | LocoraAI',
     description:
-      'The AI business operating system and verified local business directory. Discover top-rated providers, automate Google Maps SEO, and grow locally.',
+      'See what ChatGPT, Gemini and Google AI say about your business. Free 40-point checkup in 60 seconds — no signup.',
     canonicalPath: '/',
     noIndex: false,
   },
