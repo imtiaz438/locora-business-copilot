@@ -1999,7 +1999,7 @@ export const SEO_RESOURCES_DATABASE: Record<string, SeoResourceArticle> = {
         id: 'two-jobs',
         heading: '1. Two Different Jobs, Often Sold as One',
         content: [
-          'Most confusion in this decision comes from one blur: "marketing" for a dental practice is really two different jobs. The first is ongoing visibility work — keeping your Google profile complete, your information consistent, your reviews answered, and your presence in Maps and AI answers monitored as things change. The second is judgement and production work — deciding strategy, writing and building things, running campaigns, and making the calls that need experience. Software and agencies are not interchangeable because they are mostly good at different halves of that split.',
+          'Most confusion in this decision comes from one blur: "marketing" for a dental practice is really two different jobs. The first is ongoing visibility work — the SEO dental marketing and dental search marketing that keeps your Google profile complete, your information consistent, your reviews answered, and your presence in Maps and AI answers monitored as things change. The second is judgement and production work — deciding strategy, writing and building things, running campaigns, and making the calls that need experience. Software and agencies are not interchangeable because they are mostly good at different halves of that split.',
           'Once you see the two jobs clearly, the question stops being "software or agency?" and becomes "which halves of this do I need covered, and by whom?" This article walks through both halves honestly — including where the software we sell, LocoraAI, stops being the answer. A comparison that hides the limits of the cheaper option is a sales pitch, not guidance, and practice owners have good instincts for the difference.'
         ],
         keyTakeaway: 'Visibility monitoring is one job; strategy and production are another. Buy each half from whoever genuinely does it well.'
@@ -2320,7 +2320,8 @@ export const SEO_RESOURCES_DATABASE: Record<string, SeoResourceArticle> = {
       { id: 'four-and-three-star', title: '5. Four-Star and Three-Star Reviews (8–11)' },
       { id: 'one-star', title: '6. One-Star Reviews, Including Billing Frustration (12–15)' },
       { id: 'no-text-and-unrecognized', title: '7. Star-Only Reviews and Reviews You Don\'t Recognize (16–20)' },
-      { id: 'keep-it-going', title: '8. Make It a Habit — and See Your Whole Review Picture' }
+      { id: 'keep-it-going', title: '8. Make It a Habit — and See Your Whole Review Picture' },
+      { id: 'review-request-templates', title: '9. Dentist Review Request Templates' }
     ],
     sections: [
       {
@@ -2416,6 +2417,18 @@ export const SEO_RESOURCES_DATABASE: Record<string, SeoResourceArticle> = {
           'Reviews are also only one part of how your practice shows up. If you have not looked at the whole picture lately, run LocoraAI\'s free 40-point checkup for dentists: it scans how your practice appears across Google, Maps, and AI answers, and shows your score and top issues with no signup or credit card needed. Start there, fix what it surfaces, and keep the reply habit going — that combination is what turns your review profile from a risk into one of your best sources of new patients.'
         ],
         keyTakeaway: 'A named owner, a few short checks a week, and one free checkup to see the full picture — that is the whole system.'
+      },
+      {
+        id: 'review-request-templates',
+        heading: '9. Dentist Review Request Templates',
+        content: [
+          'Replying well is half the system; the other half is a steady flow of new reviews to reply to. The dentist review request that works is short, sent the same day, and asks once — with a direct link, no incentives, and no pressure. Ask every patient the same way: selectively asking only happy patients (review gating) violates Google policy and skews the profile prospective patients rely on.',
+          'Text message template: "Hi [Name], thanks for visiting [Practice Name] today. If you have a moment, a Google review helps other patients find us: [review link]. Thank you!"',
+          'Email template: subject "Thanks for your visit" — "Hi [Name], thank you for choosing [Practice Name]. If your visit went well, we would appreciate a short Google review: [review link]. And if anything fell short, reply to this email and tell us directly — we read every response."',
+          'Front-desk card template: "Enjoyed your visit? Scan to leave a Google review — it takes about a minute and helps neighbors find a dentist they can trust." Pair the card with a QR code that opens your review link.',
+          'Two guardrails keep requests safe: never offer discounts or gifts in exchange for reviews, and never mention treatment details in the request itself. Then close the loop — every review the request earns gets a reply from the templates above, which is exactly the pattern this guide is built around. For the wider picture of how reviews feed Google and AI recommendations for practices, see our guides on how dentists get recommended by ChatGPT and dentist SEO vs dental marketing agencies, linked in the related guides below.'
+        ],
+        keyTakeaway: 'Ask every patient once, the same day, with a direct link and no incentives — then reply to every review it earns.'
       }
     ],
     faqs: [
