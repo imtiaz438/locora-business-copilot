@@ -583,6 +583,57 @@ export const DirectoryHubView: React.FC<DirectoryHubViewProps> = ({
             </div>
           </div>
         </div>
+
+        {/* Provider Directory Optimization Section (mirrors prerenderPages.ts static HTML) */}
+        <div className="mt-16 pt-12 border-t border-slate-200">
+          <div className="max-w-3xl mx-auto space-y-4">
+            <h3 className="text-2xl font-black text-slate-900 font-heading tracking-tight text-center">
+              Provider Directory Optimization for Local Businesses
+            </h3>
+            <p className="text-sm text-slate-500 leading-relaxed font-sans">
+              A directory listing only earns calls when the profile behind it is complete, current, and consistent. Provider directory optimization — the practice and business listing management behind every strong profile — means keeping your business name, category, service area, hours, and contact details identical everywhere customers and AI assistants look: your Google Business Profile, your website, and directories like this one. That consistency is how search engines match your practice to the right searches with confidence.
+            </p>
+            <h4 className="text-base font-bold text-slate-900 font-heading pt-2">
+              What an optimized provider listing includes
+            </h4>
+            <ul className="list-disc pl-5 space-y-1.5 text-sm text-slate-500 leading-relaxed font-sans">
+              <li>Accurate primary category and services, in the words customers search</li>
+              <li>Verified reviews synced from your Google Business Profile</li>
+              <li>Live operating hours and a correct service area</li>
+              <li>Direct contact details — no middleman between you and the customer</li>
+              <li>A profile page structured so AI assistants like ChatGPT and Gemini can read and cite it</li>
+            </ul>
+            <h4 className="text-base font-bold text-slate-900 font-heading pt-2">
+              Frequently asked questions
+            </h4>
+            <div className="space-y-4">
+              <div>
+                <h4 className="text-sm font-bold text-slate-900 font-heading">What is provider directory optimization?</h4>
+                <p className="text-sm text-slate-500 leading-relaxed font-sans">
+                  It is the practice of keeping a business's directory profiles complete, accurate, and consistent across Google, industry directories, and AI search sources, so the business is eligible to appear — and be recommended — when customers search for its services.
+                </p>
+              </div>
+              <div>
+                <h4 className="text-sm font-bold text-slate-900 font-heading">Does a directory listing help with AI search recommendations?</h4>
+                <p className="text-sm text-slate-500 leading-relaxed font-sans">
+                  AI assistants draw on structured, consistent business data from profiles and directories when they recommend local providers. A complete, verified listing gives them accurate facts to cite; missing or conflicting details make a business harder to recommend.
+                </p>
+              </div>
+              <div>
+                <h4 className="text-sm font-bold text-slate-900 font-heading">How do I check whether my listing is optimized?</h4>
+                <p className="text-sm text-slate-500 leading-relaxed font-sans">
+                  Run the <a href="/checkup" className="text-emerald-600 font-semibold hover:underline">free LocoraAI checkup</a>. It scans your website, Google Business Profile, reviews, and AI visibility in about 60 seconds and shows exactly which details are missing or inconsistent.
+                </p>
+              </div>
+              <div>
+                <h4 className="text-sm font-bold text-slate-900 font-heading">How do I get listed in this directory?</h4>
+                <p className="text-sm text-slate-500 leading-relaxed font-sans">
+                  Find your business in the directory and <a href="/auth?mode=signup&claim=true" className="text-emerald-600 font-semibold hover:underline">claim your free profile</a> to update your services and hours, respond to customer quote requests, and show your real Google reviews and direct contact information.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
 
       {/* Quote / Lead Request Modal */}

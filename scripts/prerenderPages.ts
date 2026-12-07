@@ -897,6 +897,27 @@ ${ul([
 <p>Up-to-date operating schedules, verified addresses, and service specializations so you get help when you need it.</p>
 </section>
 <section>
+<h2>Provider Directory Optimization for Local Businesses</h2>
+<p>A directory listing only earns calls when the profile behind it is complete, current, and consistent. Provider directory optimization — the practice and business listing management behind every strong profile — means keeping your business name, category, service area, hours, and contact details identical everywhere customers and AI assistants look: your Google Business Profile, your website, and directories like this one. That consistency is how search engines match your practice to the right searches with confidence.</p>
+<h3>What an optimized provider listing includes</h3>
+${ul([
+  'Accurate primary category and services, in the words customers search',
+  'Verified reviews synced from your Google Business Profile',
+  'Live operating hours and a correct service area',
+  'Direct contact details — no middleman between you and the customer',
+  'A profile page structured so AI assistants like ChatGPT and Gemini can read and cite it',
+])}
+<h3>Frequently asked questions</h3>
+<h4>What is provider directory optimization?</h4>
+<p>It is the practice of keeping a business's directory profiles complete, accurate, and consistent across Google, industry directories, and AI search sources, so the business is eligible to appear — and be recommended — when customers search for its services.</p>
+<h4>Does a directory listing help with AI search recommendations?</h4>
+<p>AI assistants draw on structured, consistent business data from profiles and directories when they recommend local providers. A complete, verified listing gives them accurate facts to cite; missing or conflicting details make a business harder to recommend.</p>
+<h4>How do I check whether my listing is optimized?</h4>
+<p>Run the <a href="/checkup">free LocoraAI checkup</a>. It scans your website, Google Business Profile, reviews, and AI visibility in about 60 seconds and shows exactly which details are missing or inconsistent.</p>
+<h4>How do I get listed in this directory?</h4>
+<p>Find your business in the directory and <a href="/auth?mode=signup&amp;claim=true">claim your free profile</a> to update your services and hours, respond to customer quote requests, and show your real Google reviews and direct contact information.</p>
+</section>
+<section>
 <h2>Are You a Local Business Owner?</h2>
 <p>Own a business? Get listed and run your free visibility checkup.</p>
 <p><a href="/checkup">Run the free checkup</a> · <a href="/pricing">See pricing</a></p>
