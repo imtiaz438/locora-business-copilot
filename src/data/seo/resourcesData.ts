@@ -159,7 +159,8 @@ export const SEO_RESOURCES_DATABASE: Record<string, SeoResourceArticle> = {
       { id: 'tiered-pricing', title: '2. The 3-Tier Pricing Model: Good / Better / Best' },
       { id: 'sow-protection', title: '3. Protecting Your Margins: Ironclad SOW Language' },
       { id: 'turnaround-speed', title: '4. The 2-Hour Delivery Rule for Maximum Close Rates' },
-      { id: 'proposal-checklist', title: '5. Complete Proposal Generation Checklist' }
+      { id: 'proposal-checklist', title: '5. Complete Proposal Generation Checklist' },
+      { id: 'local-seo-questionnaire', title: '6. Client Onboarding: The Local SEO Questionnaire' }
     ],
     sections: [
       {
@@ -212,6 +213,16 @@ export const SEO_RESOURCES_DATABASE: Record<string, SeoResourceArticle> = {
           'Open it here: locoraai.com/seo-proposal-generator'
         ],
         keyTakeaway: 'The generator turns this guide\'s structure into a finished, client-ready proposal built from live audit data — no blank page.'
+      },
+      {
+        id: 'local-seo-questionnaire',
+        heading: '6. Client Onboarding: The Local SEO Questionnaire',
+        content: [
+          'Every strong local SEO proposal starts before the document — with the answers only the client can give. A short local SEO questionnaire, sent right after the discovery call, turns onboarding from a chain of follow-up emails into one structured intake you can price against.',
+          'Ask for: the exact business name, address and phone as they should appear everywhere; primary category and the services that make the most money; service area and any locations opening or closing; who owns the Google Business Profile and website logins; current review count and how reviews are asked for today; the competitors the client actually loses jobs to; and the one outcome that would make the engagement a success in 90 days.',
+          'Those answers map directly onto the proposal: identity details feed the audit, money services become the scope, competitors anchor the findings, and the 90-day outcome becomes the executive summary. When the questionnaire comes back, run the prospect through the free local SEO proposal generator (locoraai.com/seo-proposal-generator) — it drafts the tiered document from live audit findings, and you finish it with what the client told you.'
+        ],
+        keyTakeaway: 'A local SEO questionnaire at onboarding gives you the identity, services, competitors and success metric the proposal is priced on — then the generator drafts the document from live data.'
       }
     ],
     faqs: [
