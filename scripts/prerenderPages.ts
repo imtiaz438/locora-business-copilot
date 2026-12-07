@@ -670,7 +670,7 @@ function buildCheckupStaticHtml(): string {
   return `<article>
 <header>
 <h1>Free Local SEO Audit for Your Business</h1>
-<p>Find out exactly what's holding your local visibility back — website, Google profile, reviews, Maps ranking, and AI search — in one free 40-point checkup. No signup, no sales call.</p>
+<p>Find out exactly what's holding your local visibility back — website, Google profile, reviews, Maps ranking, and AI search. A free local SEO checkup and business listing checker that audits your SEO business listings across Google and local directories in one 40-point scan. No signup, no sales call.</p>
 </header>
 <section>
 <h2>What the audit checks</h2>

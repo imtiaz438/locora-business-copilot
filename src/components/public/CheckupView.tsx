@@ -290,7 +290,7 @@ export const CheckupView: React.FC = () => {
 
           {/* Target Supporting Copy */}
           <p className="text-base sm:text-lg text-emerald-100/90 max-w-2xl mx-auto leading-relaxed font-sans">
-            Find out exactly what&apos;s holding your local visibility back — website, Google profile, reviews, Maps ranking, and AI search — in one free 40-point checkup. No signup, no sales call.
+            Find out exactly what&apos;s holding your local visibility back — website, Google profile, reviews, Maps ranking, and AI search. A free local SEO checkup and business listing checker that audits your SEO business listings across Google and local directories in one 40-point scan. No signup, no sales call.
           </p>
 
           {/* Simple Premium Form */}
